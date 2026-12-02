@@ -1,18 +1,37 @@
 ---
 ---
 
-@article{조민성2023racun,
-  title={RaCUN : Research for Activation Function Based on Random Sampling to Increase the Robustness of Neural Network},
-  author={Cho, Minsung and Kim, Jae Hyeon and Jung, Jay Hoon},
-  journal={Proceedings of the Korea Artificial Intelligence Conference},
-  pages={305--306},
-  year={2023},
-  preview={RaCUN-preview.png},
-  abstract={Since deep neural networks demonstrated their performance in the ImageNet competition, they have been applied across various fields. 
-            However, in domains that require high reliability, their adoption has been limited due to the low trustworthiness of neural network models. 
-            To address this issue, this study proposes an activation function called RaCUN, which enhances robustness to data noise by applying a sampling technique during training. 
-            RaCUN outputs sampled values following a normal probability distribution, thereby introducing nonlinearity while maintaining compatibility with various neural network architectures. 
-            Furthermore, experimental results show that models employing RaCUN achieve higher robustness compared to conventional models—improving by approximately 2 percentage points—while maintaining comparable accuracy on the test dataset.}
+@inproceedings{cho2026decoding,
+  title={Decoding Movement from Neural Spike Trains : A Comparison of Linear and Nonelinear Models across Brain Regions and Temporal Delays},
+  author={Cho, Minsung and Yoo, Jaesung and Lemke, Stefan M. and Guo, Jian-Zhong and Hantman, Adam},
+  booktitle={Korean Journal of Artificial Intelligence (KJAI)},
+  year={2026},
+  pdf={KJAI2026.pdf},
+  preview={KJAI2026-preview.png},
+  abstract={Understanding how neural activity encodes behavior remains a central challenge in systems neuroscience. 
+            Neural spike trains offer high temporal resolution and may contain information about specific motor features, but the extent of this information remains unclear. 
+            In this preliminary study, we evaluate how well motor features can be predicted from spike trains using computational models comparing predictive performance across different motor representations: hand position and velocity. 
+            To assess whether models capture meaningful patterns rather than superficial correlations, we introduce artificial temporal lags between neural and behavioral data. 
+            Decoding score across lags show how behavioral information is distributed in spike trains across time and how computational models decode such information. 
+            Although hand position was decoded more accurately than velocity regardless of model architecture across all conditions, nonlinear models did not show a substantial advantage over linear decoders which can't explicitly model temporal dependencies, suggesting that both primarily act as projection mechanisms rather than capturing richer temporal dynamics. 
+            In addition, representation analyses further revealed that velocity decoding produced fragmented and delay-specific structures, whereas position decoding preserved smoother and more temporally continuous patterns.},
+  website={https://doi.org/10.24225/kjai.2026.14.1.19},
+  selected=true
+}
+
+@inproceedings{cho2025decoding,
+  title={Decoding Movement from Neural Spike Trains : A Comparison of Linear and Nonelinear Models across Brain Regions and Temporal Delays},
+  author={Cho, Minsung and Yoo, Jaesung and Lemke, Stefan M. and Guo, Jian-Zhong and Hantman, Adam},
+  booktitle={Conference on Cognitive Computational Neuroscience (CCN)},
+  year={2025},
+  pdf={CCN2025.pdf},
+  preview={CCN2025-preview.png},
+  abstract={Neural spike trains, which represent the spiking activity of neural population over time, provide critical insights into how the brain encodes information and generates behavior. 
+            Despite significant advances, the extent to which these spike trains encode behavioral variables—particularly movement—remains not fully understood. 
+            In this study, we compare the performance of linear and nonlinear models in predicting behavior from neural spike trains, focusing on how prediction accuracy varies with different temporal lags between neural activity and movement onset. 
+            Furthermore, we examine how prediction performance depends on the specific brain regions from which the neural signals are recorded. 
+            Our findings provide new insights into the behavioral decoding with respect to both the temporal structure of neural spike activity and the specificity of brain regions.},
+  website={https://2025.ccneuro.org/poster/?id=BA4BfVXBr5}
 }
 
 @inproceedings{cho2024toward,
@@ -31,17 +50,18 @@
   selected=true
 }
 
-@inproceedings{cho2025decoding,
-  title={Decoding Movement from Neural Spike Trains : A Comparison of Linear and Nonelinear Models across Brain Regions and Temporal Delays},
-  author={Cho, Minsung and Yoo, Jaesung and Lemke, Stefan M. and Guo, Jian-Zhong and Hantman, Adam},
-  booktitle={Conference on Cognitive Computational Neuroscience (CCN)},
-  year={2025},
-  pdf={CCN2025.pdf},
-  preview={CCN2025-preview.png},
-  abstract={Neural spike trains, which represent the spiking activity of neural population over time, provide critical insights into how the brain encodes information and generates behavior. 
-            Despite significant advances, the extent to which these spike trains encode behavioral variables—particularly movement—remains not fully understood. 
-            In this study, we compare the performance of linear and nonlinear models in predicting behavior from neural spike trains, focusing on how prediction accuracy varies with different temporal lags between neural activity and movement onset. 
-            Furthermore, we examine how prediction performance depends on the specific brain regions from which the neural signals are recorded. 
-            Our findings provide new insights into the behavioral decoding with respect to both the temporal structure of neural spike activity and the specificity of brain regions.},
-  website={https://2025.ccneuro.org/poster/?id=BA4BfVXBr5}
+
+
+@article{조민성2023racun,
+  title={RaCUN : Research for Activation Function Based on Random Sampling to Increase the Robustness of Neural Network},
+  author={Cho, Minsung and Kim, Jae Hyeon and Jung, Jay Hoon},
+  journal={Proceedings of the Korea Artificial Intelligence Conference},
+  pages={305--306},
+  year={2023},
+  preview={RaCUN-preview.png},
+  abstract={Since deep neural networks demonstrated their performance in the ImageNet competition, they have been applied across various fields. 
+            However, in domains that require high reliability, their adoption has been limited due to the low trustworthiness of neural network models. 
+            To address this issue, this study proposes an activation function called RaCUN, which enhances robustness to data noise by applying a sampling technique during training. 
+            RaCUN outputs sampled values following a normal probability distribution, thereby introducing nonlinearity while maintaining compatibility with various neural network architectures. 
+            Furthermore, experimental results show that models employing RaCUN achieve higher robustness compared to conventional models—improving by approximately 2 percentage points—while maintaining comparable accuracy on the test dataset.}
 }
